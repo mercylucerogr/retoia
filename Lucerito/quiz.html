@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Quiz IA de 10 preguntas con barra de progreso.">
+  <title>Quiz IA | IA Edu</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="header-inner">
+      <a href="index.html" class="logo"><span class="logo-icon">⚡</span><span class="logo-text">IA<span class="logo-accent">Edu</span></span></a>
+      <input type="checkbox" id="nav-toggle" class="nav-toggle" aria-label="Abrir o cerrar el menú de navegación">
+      <label for="nav-toggle" class="nav-toggle-label" aria-hidden="true"><span class="burger-line"></span><span class="burger-line"></span><span class="burger-line"></span></label>
+      <nav class="main-nav" aria-label="Principal">
+        <ul class="nav-list">
+          <li><a href="index.html">Inicio</a></li>
+          <li><a href="ia.html">¿Qué es la IA?</a></li>
+          <li><a href="etica.html">Uso ético de la IA</a></li>
+          <li><a href="juegos.html">Zona de Juegos 🎮</a></li>
+          <li><a href="reto.html">Reto contra el tiempo ⏱️</a></li>
+          <li><a href="evaluacion.html">Evaluación 📝</a></li>
+          <li><a href="recursos.html">Recursos</a></li>
+          <li><a href="creditos.html">Créditos</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+  <main>
+    <section class="section section-alt section-animate">
+      <div class="container container-narrow">
+        <header class="section-header">
+          <span class="section-icon">❓</span>
+          <h2>Quiz IA</h2>
+          <p class="section-sub">10 preguntas de selección múltiple</p>
+        </header>
+        <div class="quiz-form glass-card" id="quiz-module">
+          <div class="quiz-topbar">
+            <p class="quiz-counter" id="quiz-counter">Pregunta 1 de 10</p>
+            <p class="quiz-score" id="quiz-score">Puntaje: 0 / 100</p>
+          </div>
+          <div class="quiz-progress"><div class="quiz-progress-bar" id="quiz-progress-bar"></div></div>
+          <div class="quiz-question-wrap">
+            <h3 id="quiz-question"></h3>
+            <div id="quiz-options" class="quiz-options"></div>
+          </div>
+          <div class="quiz-actions">
+            <button class="btn btn-primary btn-glow game-btn" id="quiz-prev" type="button">Anterior</button>
+            <button class="btn btn-primary btn-glow game-btn" id="quiz-next" type="button">Siguiente</button>
+            <button class="btn btn-primary btn-glow game-btn" id="quiz-submit" type="button">Finalizar Quiz</button>
+            <button class="btn btn-primary btn-glow game-btn" id="quiz-reset" type="button">Reiniciar</button>
+          </div>
+          <p class="game-feedback" id="quiz-feedback">Selecciona una opción para cada pregunta.</p>
+          <div class="result-panel" id="quiz-result" hidden>
+            <h4>Resultado final</h4>
+            <p><strong>Puntaje:</strong> <span id="quiz-final-score">0</span> / 100</p>
+            <p id="quiz-final-message"></p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>© <span class="footer-year">2026</span> IA Edu · Uso responsable de la tecnología</p>
+      <a href="juegos.html" class="footer-top">← Volver a juegos</a>
+    </div>
+  </footer>
+  <script src="quiz.js"></script>
+</body>
+</html>

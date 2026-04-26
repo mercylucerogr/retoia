@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Juego Memorama sobre uso responsable de IA.">
+  <title>Memorama IA | IA Edu</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="header-inner">
+      <a href="index.html" class="logo"><span class="logo-icon">⚡</span><span class="logo-text">IA<span class="logo-accent">Edu</span></span></a>
+      <input type="checkbox" id="nav-toggle" class="nav-toggle" aria-label="Abrir o cerrar el menú de navegación">
+      <label for="nav-toggle" class="nav-toggle-label" aria-hidden="true"><span class="burger-line"></span><span class="burger-line"></span><span class="burger-line"></span></label>
+      <nav class="main-nav" aria-label="Principal">
+        <ul class="nav-list">
+          <li><a href="index.html">Inicio</a></li>
+          <li><a href="ia.html">¿Qué es la IA?</a></li>
+          <li><a href="etica.html">Uso ético de la IA</a></li>
+          <li><a href="juegos.html">Zona de Juegos 🎮</a></li>
+          <li><a href="reto.html">Reto contra el tiempo ⏱️</a></li>
+          <li><a href="evaluacion.html">Evaluación 📝</a></li>
+          <li><a href="recursos.html">Recursos</a></li>
+          <li><a href="creditos.html">Créditos</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+  <main>
+    <section class="section section-alt section-animate">
+      <div class="container">
+        <header class="section-header">
+          <span class="section-icon">🃏</span>
+          <h2>Memorama</h2>
+          <p class="section-sub">Empareja conceptos y prácticas responsables de IA</p>
+        </header>
+        <section class="game-module glass-card" id="memorama-module" aria-labelledby="memorama-title">
+          <div class="game-module-head">
+            <h3 id="memorama-title">Memorama: uso responsable de la IA</h3>
+            <p>12 parejas · 24 cartas · puntaje en tiempo real</p>
+          </div>
+          <div class="game-toolbar">
+            <div class="metric-pill"><span>Puntaje</span><strong id="mem-score">0</strong></div>
+            <div class="metric-pill"><span>Intentos</span><strong id="mem-attempts">0</strong></div>
+            <div class="metric-pill"><span>Pares</span><strong id="mem-pairs">0 / 12</strong></div>
+            <button class="btn btn-primary btn-glow game-btn" id="mem-reset" type="button">Reiniciar</button>
+          </div>
+          <p class="game-feedback" id="mem-feedback">Haz clic en dos cartas para empezar.</p>
+          <div class="memorama-board" id="memorama-board" aria-live="polite"></div>
+          <div class="confetti-layer" id="mem-confetti" aria-hidden="true"></div>
+        </section>
+      </div>
+    </section>
+  </main>
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>© <span class="footer-year">2026</span> IA Edu · Uso responsable de la tecnología</p>
+      <a href="juegos.html" class="footer-top">← Volver a juegos</a>
+    </div>
+  </footer>
+  <script src="memorama.js"></script>
+</body>
+</html>

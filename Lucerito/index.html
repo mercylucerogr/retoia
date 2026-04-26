@@ -1,0 +1,450 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Reto educativo sobre uso ético de la inteligencia artificial para estudiantes. Aprende jugando.">
+  <title>¿Usas la IA o la IA te usa a ti? | Reto educativo</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <!-- Navegación fija: menú hamburguesa con checkbox (solo CSS) -->
+  <header class="site-header">
+    <div class="header-inner">
+      <a href="#inicio" class="logo">
+        <span class="logo-icon" aria-hidden="true">⚡</span>
+        <span class="logo-text">IA<span class="logo-accent">Edu</span></span>
+      </a>
+
+      <input type="checkbox" id="nav-toggle" class="nav-toggle" aria-label="Abrir o cerrar el menú de navegación">
+      <label for="nav-toggle" class="nav-toggle-label" aria-hidden="true">
+        <span class="burger-line"></span>
+        <span class="burger-line"></span>
+        <span class="burger-line"></span>
+      </label>
+
+      <nav class="main-nav" aria-label="Principal">
+        <ul class="nav-list">
+          <li><a href="index.html">Inicio</a></li>
+          <li><a href="ia.html">¿Qué es la IA?</a></li>
+          <li><a href="etica.html">Uso ético de la IA</a></li>
+          <li><a href="juegos.html">Zona de Juegos 🎮</a></li>
+          <li><a href="reto.html">Reto contra el tiempo ⏱️</a></li>
+          <li><a href="evaluacion.html">Evaluación 📝</a></li>
+          <li><a href="recursos.html">Recursos</a></li>
+          <li><a href="creditos.html">Créditos</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- 1. INICIO -->
+    <section id="inicio" class="hero">
+      <div class="hero-bg" aria-hidden="true"></div>
+      <div class="hero-grid-overlay" aria-hidden="true"></div>
+      <div class="hero-content">
+        <p class="hero-badge">Reto interactivo · Educación digital</p>
+        <h1 class="hero-title">
+          <span class="hero-title-line">🚀 ¿Usas la IA o la IA te usa a ti?</span>
+        </h1>
+        <p class="hero-lead">
+          La inteligencia artificial está cambiando la forma en que aprendemos…
+          pero ¿la estás usando correctamente?
+          Atrévete a descubrirlo en este reto interactivo donde aprenderás jugando 🎮
+        </p>
+        <a href="juegos.html" class="btn btn-primary btn-glow">
+          <span>Comenzar reto</span>
+          <span class="btn-arrow" aria-hidden="true">→</span>
+        </a>
+      </div>
+      <div class="hero-orbs" aria-hidden="true">
+        <span class="orb orb-1"></span>
+        <span class="orb orb-2"></span>
+        <span class="orb orb-3"></span>
+      </div>
+    </section>
+
+    <!-- 2. ¿QUÉ ES LA IA? -->
+    <section id="que-es-ia" class="section section-alt section-animate">
+      <div class="container">
+        <header class="section-header">
+          <span class="section-icon" aria-hidden="true">🤖</span>
+          <h2>¿Qué es la IA?</h2>
+          <p class="section-sub">Conceptos claros para empezar con buen pie</p>
+        </header>
+
+        <div class="intro-text glass-card">
+          <p>
+            La inteligencia artificial es una tecnología que permite a las máquinas realizar tareas que normalmente requieren inteligencia humana: reconocer patrones, entender lenguaje, sugerir respuestas y mucho más.
+          </p>
+          <p class="highlight-gold">
+            👉 La IA no piensa por ti… <strong>tú decides cómo usarla.</strong>
+          </p>
+        </div>
+
+        <div class="cards-grid cards-ia">
+          <a href="asistentes.html" class="info-card" aria-label="Ir a Asistentes y apps">
+            <article class="card card-hover">
+              <span class="card-emoji" aria-hidden="true">📱</span>
+              <h3>Asistentes y apps</h3>
+              <p>Traducción, resúmenes y organización del día a día.</p>
+            </article>
+          </a>
+          <a href="estudio.html" class="info-card" aria-label="Ir a Estudio">
+            <article class="card card-hover">
+              <span class="card-emoji" aria-hidden="true">🎓</span>
+              <h3>Estudio</h3>
+              <p>Repaso, mapas conceptuales y práctica guiada.</p>
+            </article>
+          </a>
+          <a href="creatividad.html" class="info-card" aria-label="Ir a Creatividad">
+            <article class="card card-hover">
+              <span class="card-emoji" aria-hidden="true">🎨</span>
+              <h3>Creatividad</h3>
+              <p>Imágenes, música e ideas… siempre con criterio humano.</p>
+            </article>
+          </a>
+          <a href="ciencia.html" class="info-card" aria-label="Ir a Ciencia">
+            <article class="card card-hover">
+              <span class="card-emoji" aria-hidden="true">🔬</span>
+              <h3>Ciencia</h3>
+              <p>Simulaciones y análisis de datos a gran escala.</p>
+            </article>
+          </a>
+        </div>
+
+        <div class="video-block glass-card">
+          <h3 class="video-title">📺 Video para profundizar</h3>
+          <p class="video-caption">Contenido educativo sobre IA (ejemplo embebido).</p>
+          <div class="video-wrap">
+            <iframe
+              src="https://www.youtube.com/embed/JMUxmLyrhSk"
+              title="Video educativo sobre inteligencia artificial"
+              allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+              allowfullscreen
+              loading="lazy"></iframe>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. USO ÉTICO -->
+    <section id="uso-etico" class="section section-animate">
+      <div class="container">
+        <header class="section-header">
+          <span class="section-icon" aria-hidden="true">⚖️</span>
+          <h2>Uso ético de la IA</h2>
+          <p class="section-sub">Reglas claras, decisiones conscientes</p>
+        </header>
+
+        <p class="ethics-lead glass-card">
+          Usar la IA no es hacer trampa… <strong>❌ Copiar sin entender sí lo es.</strong>
+        </p>
+
+        <div class="ethics-compare">
+          <div class="ethics-panel ethics-good">
+            <div class="ethics-panel-head">
+              <span class="ethics-icon" aria-hidden="true">✔️</span>
+              <h3>Buen uso</h3>
+            </div>
+            <ul class="ethics-list">
+              <li>Pedir explicaciones paso a paso y luego resolver tú.</li>
+              <li>Revisar y corregir lo que genera la IA.</li>
+              <li>Citar herramientas cuando lo pida tu institución.</li>
+              <li>Usar la IA para practicar, no para entregar sin aprender.</li>
+            </ul>
+          </div>
+          <div class="ethics-panel ethics-bad">
+            <div class="ethics-panel-head">
+              <span class="ethics-icon" aria-hidden="true">❌</span>
+              <h3>Mal uso</h3>
+            </div>
+            <ul class="ethics-list">
+              <li>Entregar textos o código sin leerlos ni entenderlos.</li>
+              <li>Fingir autoría de ideas que no son tuyas.</li>
+              <li>Ignorar las normas académicas de tu colegio o universidad.</li>
+              <li>Depender al 100% de respuestas sin verificar fuentes.</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. ZONA DE JUEGOS -->
+    <section id="zona-juegos" class="section section-alt section-animate">
+      <div class="container">
+        <header class="section-header">
+          <span class="section-icon" aria-hidden="true">🎮</span>
+          <h2>Zona de Juegos</h2>
+          <p class="section-sub">Aprende jugando 🎯 · práctica universitaria con enfoque ético</p>
+        </header>
+
+        <div class="games-grid games-preview">
+          <a class="game-card card-hover" href="memorama.html">
+            <div class="game-card-inner">
+              <span class="game-icon" aria-hidden="true">🃏</span>
+              <h3>Memorama ético</h3>
+              <p>24 cartas (4x6) para conectar conceptos clave y buenas decisiones académicas.</p>
+              <span class="game-tag">+5 acierto · -1 error</span>
+            </div>
+          </a>
+          <a class="game-card card-hover" href="acertijos.html">
+            <div class="game-card-inner">
+              <span class="game-icon" aria-hidden="true">🧩</span>
+              <h3>Acertijos reflexivos</h3>
+              <p>Escenarios de ética en IA para fortalecer tu criterio profesional.</p>
+              <span class="game-tag">Puntaje 0 - 100</span>
+            </div>
+          </a>
+          <a class="game-card card-hover" href="quiz.html">
+            <div class="game-card-inner">
+              <span class="game-icon" aria-hidden="true">❓</span>
+              <h3>Quiz académico</h3>
+              <p>10 preguntas de opción múltiple con progreso y retroalimentación educativa.</p>
+              <span class="game-tag">Hasta 100 puntos</span>
+            </div>
+          </a>
+          <a class="game-card card-hover game-card-placeholder" href="juegos.html">
+            <div class="game-card-inner">
+              <span class="game-icon" aria-hidden="true">🖱️</span>
+              <h3>Drag &amp; Drop</h3>
+              <p>Estructura preparada para futura integración del juego de clasificación.</p>
+              <span class="game-tag">Próximamente</span>
+            </div>
+          </a>
+        </div>
+
+        <section class="game-module glass-card" id="memorama-module" aria-labelledby="memorama-title">
+          <div class="game-module-head">
+            <h3 id="memorama-title">🃏 Memorama: uso responsable de la IA</h3>
+            <p>Empareja 12 parejas sobre conceptos, prácticas y correcciones.</p>
+          </div>
+          <div class="game-toolbar">
+            <div class="metric-pill"><span>Puntaje</span><strong id="mem-score">0</strong></div>
+            <div class="metric-pill"><span>Intentos</span><strong id="mem-attempts">0</strong></div>
+            <div class="metric-pill"><span>Pares</span><strong id="mem-pairs">0 / 12</strong></div>
+            <button class="btn btn-primary btn-glow game-btn" id="mem-reset" type="button">Reiniciar</button>
+          </div>
+          <p class="game-feedback" id="mem-feedback">Haz clic en dos cartas para empezar.</p>
+          <div class="memorama-board" id="memorama-board" aria-live="polite"></div>
+          <div class="confetti-layer" id="mem-confetti" aria-hidden="true"></div>
+        </section>
+
+        <section class="game-module glass-card" id="acertijos-module" aria-labelledby="acertijos-title">
+          <div class="game-module-head">
+            <h3 id="acertijos-title">🧩 Juego de Acertijos Éticos</h3>
+            <p>Reflexiona sobre responsabilidad académica, copia vs aprendizaje y uso ético de IA.</p>
+          </div>
+          <div class="game-toolbar">
+            <div class="metric-pill"><span>Pregunta</span><strong id="ac-current">1 / 5</strong></div>
+            <div class="metric-pill"><span>Correctas</span><strong id="ac-correct">0</strong></div>
+            <button class="btn btn-primary btn-glow game-btn" id="ac-next" type="button">Siguiente</button>
+            <button class="btn btn-primary btn-glow game-btn" id="ac-reset" type="button">Reiniciar</button>
+          </div>
+          <div class="riddle-card" id="ac-question-card">
+            <p class="riddle-question" id="ac-question"></p>
+            <div class="riddle-options" id="ac-options"></div>
+            <p class="game-feedback" id="ac-feedback">Selecciona una respuesta para validar.</p>
+          </div>
+          <div class="result-panel" id="ac-result" hidden>
+            <h4>Resultado de Acertijos</h4>
+            <p><strong>Puntaje total:</strong> <span id="ac-score-final">0</span> / 100</p>
+            <p id="ac-message"></p>
+          </div>
+        </section>
+      </div>
+    </section>
+
+    <!-- 5. RETO CONTRA EL TIEMPO -->
+    <section id="reto-tiempo" class="section section-animate">
+      <div class="container">
+        <header class="section-header">
+          <span class="section-icon" aria-hidden="true">⏱️</span>
+          <h2>Reto contra el tiempo</h2>
+          <p class="section-sub">⏳ ¡El tiempo corre!</p>
+        </header>
+
+        <div class="challenge-layout">
+          <aside class="challenge-sidebar glass-card">
+            <h3 class="challenge-sidebar-title">Temporizador</h3>
+            <!-- Simulación visual: sin JS, solo CSS animation -->
+            <div class="timer-visual" aria-hidden="true">
+              <div class="timer-ring">
+                <svg viewBox="0 0 100 100" class="timer-svg">
+                  <defs>
+                    <linearGradient id="timerGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+                      <stop offset="0%" style="stop-color:#38bdf8"/>
+                      <stop offset="100%" style="stop-color:#a855f7"/>
+                    </linearGradient>
+                  </defs>
+                  <circle class="timer-track" cx="50" cy="50" r="42" />
+                  <circle class="timer-progress" cx="50" cy="50" r="42" />
+                </svg>
+                <div class="timer-digits">
+                  <span class="timer-mock">03:00</span>
+                </div>
+              </div>
+              <p class="timer-note">Simulación visual (sin cronómetro real sin JS)</p>
+            </div>
+            <div class="score-box">
+              <span class="score-label">Puntuación</span>
+              <span class="score-value">— / 100</span>
+            </div>
+            <div class="rank-box">
+              <span class="rank-label">Ranking</span>
+              <ol class="rank-list">
+                <li><span class="rank-medal">🥇</span> Estudiante A — 980 pts</li>
+                <li><span class="rank-medal">🥈</span> Estudiante B — 920 pts</li>
+                <li><span class="rank-medal">🥉</span> Estudiante C — 880 pts</li>
+              </ol>
+              <p class="rank-hint">Ejemplo ilustrativo para motivar el juego.</p>
+            </div>
+          </aside>
+
+          <div class="challenge-main glass-card">
+            <h3>Preguntas rápidas</h3>
+            <ol class="challenge-questions">
+              <li>
+                <p class="q-text">¿Qué debes hacer siempre con una respuesta de la IA antes de usarla en un trabajo?</p>
+                <ul class="q-options">
+                  <li><label><input type="radio" name="q1"> Ignorarla</label></li>
+                  <li><label><input type="radio" name="q1"> Revisarla y entenderla</label></li>
+                  <li><label><input type="radio" name="q1"> Copiarla tal cual</label></li>
+                </ul>
+              </li>
+              <li>
+                <p class="q-text">Un uso ético de la IA en el estudio es…</p>
+                <ul class="q-options">
+                  <li><label><input type="radio" name="q2"> Pedir que haga todo el ensayo</label></li>
+                  <li><label><input type="radio" name="q2"> Usarla para aclarar dudas y practicar</label></li>
+                </ul>
+              </li>
+            </ol>
+            <p class="challenge-footnote">En una versión con servidor o JS, aquí se validarían las respuestas y el tiempo.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6. EVALUACIÓN / QUIZ -->
+    <section id="evaluacion" class="section section-alt section-animate">
+      <div class="container container-narrow">
+        <header class="section-header">
+          <span class="section-icon" aria-hidden="true">📝</span>
+          <h2>Quiz</h2>
+          <p class="section-sub">Evalúa tu criterio académico con progreso en tiempo real</p>
+        </header>
+
+        <p class="eval-intro highlight-gold glass-card">
+          👉 Lo importante no es solo responder, sino <strong>comprender.</strong>
+        </p>
+
+        <div class="quiz-form glass-card" id="quiz-module">
+          <div class="quiz-topbar">
+            <p class="quiz-counter" id="quiz-counter">Pregunta 1 de 10</p>
+            <p class="quiz-score" id="quiz-score">Puntaje: 0 / 100</p>
+          </div>
+          <div class="quiz-progress">
+            <div class="quiz-progress-bar" id="quiz-progress-bar"></div>
+          </div>
+          <div class="quiz-question-wrap">
+            <h3 id="quiz-question"></h3>
+            <div id="quiz-options" class="quiz-options"></div>
+          </div>
+          <div class="quiz-actions">
+            <button class="btn btn-primary btn-glow game-btn" id="quiz-prev" type="button">Anterior</button>
+            <button class="btn btn-primary btn-glow game-btn" id="quiz-next" type="button">Siguiente</button>
+            <button class="btn btn-primary btn-glow game-btn" id="quiz-submit" type="button">Finalizar Quiz</button>
+            <button class="btn btn-primary btn-glow game-btn" id="quiz-reset" type="button">Reiniciar</button>
+          </div>
+          <p class="game-feedback" id="quiz-feedback">Selecciona una opción para cada pregunta.</p>
+          <div class="result-panel" id="quiz-result" hidden>
+            <h4>Resultado final</h4>
+            <p><strong>Puntaje:</strong> <span id="quiz-final-score">0</span> / 100</p>
+            <p id="quiz-final-message"></p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 7. RECURSOS -->
+    <section id="recursos" class="section section-animate">
+      <div class="container">
+        <header class="section-header">
+          <span class="section-icon" aria-hidden="true">📚</span>
+          <h2>Recursos</h2>
+          <p class="section-sub">Sigue aprendiendo con material seleccionado</p>
+        </header>
+
+        <div class="resources-grid">
+          <div class="resource-column glass-card">
+            <h3>📹 Videos</h3>
+            <ul class="resource-list">
+              <li><a href="https://www.youtube.com/results?search_query=ética+inteligencia+artificial+educación" target="_blank" rel="noopener noreferrer">Búsqueda: ética e IA en educación</a></li>
+              <li><a href="https://www.youtube.com/results?search_query=alfabetización+IA+estudiantes" target="_blank" rel="noopener noreferrer">Alfabetización en IA para estudiantes</a></li>
+            </ul>
+          </div>
+          <div class="resource-column glass-card">
+            <h3>🔗 Enlaces</h3>
+            <ul class="resource-list">
+              <li><a href="https://es.wikipedia.org/wiki/Inteligencia_artificial" target="_blank" rel="noopener noreferrer">Wikipedia: Inteligencia artificial</a></li>
+              <li><a href="https://www.unesco.org/es/artificial-intelligence" target="_blank" rel="noopener noreferrer">UNESCO e inteligencia artificial</a></li>
+            </ul>
+          </div>
+          <div class="resource-column glass-card">
+            <h3>🛠️ Herramientas IA</h3>
+            <ul class="resource-list">
+              <li><a href="https://openai.com" target="_blank" rel="noopener noreferrer">OpenAI</a> — chat y asistentes</li>
+              <li><a href="https://gemini.google.com" target="_blank" rel="noopener noreferrer">Google Gemini</a></li>
+              <li><a href="https://claude.ai" target="_blank" rel="noopener noreferrer">Claude</a></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 8. CRÉDITOS -->
+    <section id="creditos" class="section section-credits section-animate">
+      <div class="container container-narrow">
+        <header class="section-header">
+          <span class="section-icon" aria-hidden="true">👩‍🏫</span>
+          <h2>Créditos</h2>
+        </header>
+        <div class="credits-card glass-card">
+          <p class="credits-main">
+            Proyecto educativo desarrollado en el marco de la <strong>Maestría en TIC aplicadas a la educación</strong>, con el propósito de promover un uso consciente, ético y creativo de la inteligencia artificial en contextos de enseñanza secundaria y superior.
+          </p>
+          <dl class="credits-meta">
+            <div>
+              <dt>Autor</dt>
+              <dd>[Tu nombre]</dd>
+            </div>
+            <div>
+              <dt>Institución</dt>
+              <dd>[Nombre de la universidad o centro]</dd>
+            </div>
+            <div>
+              <dt>Propósito</dt>
+              <dd>Material didáctico abierto para aulas y autoestudio.</dd>
+            </div>
+          </dl>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>© <span class="footer-year">2026</span> IA Edu · Uso responsable de la tecnología</p>
+      <a href="#inicio" class="footer-top">↑ Volver arriba</a>
+    </div>
+  </footer>
+  <script src="memorama.js"></script>
+  <script src="acertijos.js"></script>
+  <script src="quiz.js"></script>
+</body>
+</html>

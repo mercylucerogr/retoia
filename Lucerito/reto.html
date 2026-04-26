@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Reto contra el tiempo sobre uso responsable de IA.">
+  <title>Reto contra el tiempo | IA Edu</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="header-inner">
+      <a href="index.html" class="logo"><span class="logo-icon">⚡</span><span class="logo-text">IA<span class="logo-accent">Edu</span></span></a>
+      <input type="checkbox" id="nav-toggle" class="nav-toggle" aria-label="Abrir o cerrar el menú de navegación">
+      <label for="nav-toggle" class="nav-toggle-label" aria-hidden="true"><span class="burger-line"></span><span class="burger-line"></span><span class="burger-line"></span></label>
+      <nav class="main-nav" aria-label="Principal">
+        <ul class="nav-list">
+          <li><a href="index.html">Inicio</a></li>
+          <li><a href="ia.html">¿Qué es la IA?</a></li>
+          <li><a href="etica.html">Uso ético de la IA</a></li>
+          <li><a href="juegos.html">Zona de Juegos 🎮</a></li>
+          <li><a href="reto.html">Reto contra el tiempo ⏱️</a></li>
+          <li><a href="evaluacion.html">Evaluación 📝</a></li>
+          <li><a href="recursos.html">Recursos</a></li>
+          <li><a href="creditos.html">Créditos</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+  <main>
+    <section class="section section-animate">
+      <div class="container">
+        <header class="section-header">
+          <span class="section-icon">⏱️</span>
+          <h2>Reto contra el tiempo</h2>
+          <p class="section-sub">⏳ ¡El tiempo corre!</p>
+        </header>
+        <div class="challenge-layout">
+          <aside class="challenge-sidebar glass-card">
+            <h3 class="challenge-sidebar-title">Temporizador</h3>
+            <div class="timer-visual" aria-hidden="true">
+              <div class="timer-ring">
+                <svg viewBox="0 0 100 100" class="timer-svg">
+                  <defs><linearGradient id="timerGrad" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" style="stop-color:#38bdf8"/><stop offset="100%" style="stop-color:#a855f7"/></linearGradient></defs>
+                  <circle class="timer-track" cx="50" cy="50" r="42" />
+                  <circle class="timer-progress" cx="50" cy="50" r="42" />
+                </svg>
+                <div class="timer-digits"><span class="timer-mock">03:00</span></div>
+              </div>
+              <p class="timer-note">Simulación visual. Puedes conectar lógica real más adelante.</p>
+            </div>
+            <div class="score-box"><span class="score-label">Puntuación</span><span class="score-value">— / 100</span></div>
+            <div class="rank-box"><span class="rank-label">Ranking</span><ol class="rank-list"><li><span class="rank-medal">🥇</span> Estudiante A — 980 pts</li><li><span class="rank-medal">🥈</span> Estudiante B — 920 pts</li><li><span class="rank-medal">🥉</span> Estudiante C — 880 pts</li></ol></div>
+          </aside>
+          <div class="challenge-main glass-card">
+            <h3>Práctica rápida</h3>
+            <ol class="challenge-questions">
+              <li><p class="q-text">¿Qué debes hacer antes de usar una respuesta de IA en tu informe?</p><ul class="q-options"><li><label><input type="radio" name="q1"> Verificar y comprender</label></li><li><label><input type="radio" name="q1"> Copiar sin revisar</label></li></ul></li>
+              <li><p class="q-text">¿Qué acción demuestra integridad académica?</p><ul class="q-options"><li><label><input type="radio" name="q2"> Citar uso de IA si la norma lo solicita</label></li><li><label><input type="radio" name="q2"> Ocultar uso de IA</label></li></ul></li>
+            </ol>
+            <p class="challenge-footnote">Versión de demostración visual en formato multipágina.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>© <span class="footer-year">2026</span> IA Edu · Uso responsable de la tecnología</p>
+      <a href="index.html" class="footer-top">↑ Inicio</a>
+    </div>
+  </footer>
+</body>
+</html>
